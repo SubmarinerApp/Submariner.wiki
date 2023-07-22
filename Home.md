@@ -1,3 +1,4 @@
 Documentation on Submariner.
 
-* [Server Compatibility](Servers)
+* [**Server Compatibility**](Servers)
+* [**Supported Audio Formats**](Supported-Audio-Formats)
