@@ -1,4 +1,8 @@
-Submariner uses system APIs to play back audio. This means it's subject to whatever macOS supports. Apple provides a list of [what was supported in 10.5](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/CoreAudioOverview/SupportedAudioFormatsMacOSX/SupportedAudioFormatsMacOSX.html); in addition to these formats, FLAC is supported. As of macOS 12, Opus is supported, but only in CAF or WebM files, *not* in the normal Ogg container format - practically, this means existing Opus files aren't supported without changing their container (but not re-encoding).
+Submariner uses system APIs to play back audio. This means it's subject to whatever macOS supports. Apple provides a list of [what was supported in 10.5](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/CoreAudioOverview/SupportedAudioFormatsMacOSX/SupportedAudioFormatsMacOSX.html). Basically, your typical MP3, AAC, ALAC, Wave, AC-3, and a bunch of legacy formats. In addition to these formats, FLAC is supported since about 10.13.
+
+As of macOS 12, Opus is supported, but only in CAF or WebM files, *not* in the normal Ogg container format - practically, this means existing Opus files aren't supported without changing their container (but not re-encoding).
+
+Vorbis is *not* supported by macOS.
 
 Note that your server can transcode audio into a supported format (or lower bitrate, to save bandwidth). Not all servers implement this, but at least Subsonic and Navidrome do. Consult the documentation for your implementation.
 
