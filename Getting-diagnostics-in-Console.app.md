@@ -24,6 +24,6 @@ If you're pasting into a GitHub comment, please put them in a code block - the M
 
 ## What's with the `<private>`?
 
-Some things are useful for developers to look at, but can include PII or other secrets like passwords. The structured logging framework in macOS lets you mark some strings as sensitive, so that they won't be included in logging for end users, but still useful for developers. This way, you should be able to safely 
+Some things are useful for developers to look at, but can include PII or other secrets like passwords. The structured logging framework in macOS lets you mark some strings as sensitive, so that they won't be included in logging for end users, but still useful for developers. This way, you should be able to safely copy things when you select all messages.
 
 If you really want to see these, the output window in Xcode for a self-built version will always include the sensitive information.
